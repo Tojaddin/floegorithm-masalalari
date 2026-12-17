@@ -1,0 +1,21 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="1-TOPSHIRIQ"/>
+        <attribute name="authors" value="IT Park Bogot 11"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-12 01:42:15 "/>
+        <attribute name="created" value="SVQgUGFyayBCb2dvdCAxMTtERVNLVE9QLVZUM0hNVk07MjAyNi0xMi0xMjsiMDE6Mzk6NTIgIjszNTYz"/>
+        <attribute name="edited" value="SVQgUGFyayBCb2dvdCAxMTtERVNLVE9QLVZUM0hNVk07MjAyNi0xMi0xMjsiMDE6NDI6MTUgIjsxOzM2NjQ="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="X, Y, Z" type="Real" array="False" size=""/>
+            <input variable="X"/>
+            <input variable="Y"/>
+            <assign variable="Z" expression="X+Y"/>
+            <output expression="Z" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>
